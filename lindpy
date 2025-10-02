@@ -1,0 +1,26 @@
+lindpy/
+├── app.py                   # Streamlit main application entrypoint
+├── config.toml              # Streamlit server configuration
+│
+├── lsystem.py               # Core L-system class & utilities
+├── turtle_2d.py             # 2D Turtle graphics for drawing
+├── fractal_3d.py            # 3D fractal turtle engine
+├── presets.py               # Predefined fractal presets
+│
+├── utils/
+│   ├── export_svg.py        # Export 2D paths as SVG
+│   ├── export_obj.py        # Export 3D paths as OBJ/STL
+│   └── __init__.py
+│
+├── tests/
+│   ├── test_lsystem.py      # Unit tests for LSystem
+│   ├── test_turtle_2d.py    # Unit tests for 2D turtle
+│   ├── test_fractal_3d.py   # Unit tests for 3D fractal
+│   └── __init__.py
+│
+├── assets/
+│   ├── screenshots/         # App screenshots
+│   └── exports/             # Saved fractal outputs (SVG, PNG, OBJ)
+│
+├── requirements.txt         # Python dependencies
+└── README.md                # Project documentation

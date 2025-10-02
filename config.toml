@@ -1,0 +1,45 @@
+# ================================
+# lindpy CONFIGURATION (TOML)
+# ================================
+
+[server]
+# Server hosting options for web/CLI UI
+headless = true              # Run without GUI (CLI/REST only)
+address  = "0.0.0.0"         # Listen address (0.0.0.0 = all interfaces)
+port     = 5000              # Port to bind the server
+workers  = 2                 # Worker processes for request handling
+loglevel = "info"            # debug | info | warning | error
+
+[engine]
+# Core L-system engine settings
+iterations   = 6             # Number of rewrite iterations
+max_symbols  = 1000000       # Hard cap on expanded string length
+mode         = "D0L"         # D0L | STOCH | CTX | PARAM
+seed         = 42            # RNG seed for stochastic rules
+strict       = true          # Fail on unknown symbols (true) or ignore (false)
+
+[render]
+# 2D/3D rendering settings
+dimension    = "2d"          # 2d | 3d
+angle        = 22.5          # Default turn angle (degrees)
+step_length  = 6.0           # Default forward step size
+origin       = [0.0, 0.0]    # Starting coordinates
+heading      = 90.0          # Starting angle (degrees, 0 = east)
+
+[style]
+# Visual styling and output
+stroke_width = 1.5
+palette      = ["#0066cc", "#3399ff", "#66ccff"]
+background   = "#ffffff"
+
+[export]
+# Output controls
+format       = "svg"         # svg | png | obj | stl
+output_path  = "output/lindpy_render.svg"
+dpi          = 300           # Only applies to raster exports (png)
+merge_paths  = true
+simplify_tol = 0.001
+
+[presets]
+# Optional named presets to load instead of inline config
+use_preset = "fractal_plant"
